@@ -1,0 +1,31 @@
+{
+  "productName": "pomodoro-timer",
+  "version": "1.0.0",
+  "identifier": "com.pomodoro.timer",
+  "build": {
+    "devtools": true,
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "番茄钟",
+        "width": 420,
+        "height": 620,
+        "resizable": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "capabilities": ["notification"]
+    }
+  },
+  "plugins": {
+    "notification": {
+      "all": true
+    }
+  }
+}

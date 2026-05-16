@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python pomodoro.py)",
+      "Bash(kill %1)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('pomodoro.py', doraise=True\\)\")",
+      "Bash(timeout 3 python -c ' *)",
+      "Bash(python -c ' *)",
+      "Bash(npm --version)",
+      "Bash(cargo --version)",
+      "Bash(rustc --version)",
+      "Bash(curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs)",
+      "Bash(sh -s -- -y --default-toolchain stable)",
+      "Bash(npm install *)",
+      "Bash(~/.cargo/bin/cargo.exe --version)",
+      "Bash(~/.cargo/bin/rustc.exe --version)",
+      "Bash(~/.cargo/bin/rustup.exe default *)",
+      "Bash(npm run *)",
+      "Bash(~/.cargo/bin/cargo.exe check *)"
+    ]
+  }
+}
